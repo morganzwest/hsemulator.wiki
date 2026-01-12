@@ -1,17 +1,10 @@
-## HubSpot Workflow Actions - Local Emulator
-
-- [[Home]]
-- [[Getting Started]]
-- [[Project Structure]]
-- [[Configuration]]
-- [[Running Actions]]
-- [[Assertions]]
-- [[Snapshots]]
-- [[Budgets & Limits]]
-
 ---
 
-## Links
+**hsemulator** — Local runner for HubSpot Workflow Custom Code Actions  
+Built for fast iteration, deterministic testing, and CI confidence.
 
-- [GitHub Repository](https://github.com/morganzwest/Local-HubSpot-Emulator)
-- [Issues](https://github.com/morganzwest/Local-HubSpot-Emulator/issues)
+- Exact code parity with HubSpot
+- Assertions, snapshots, budgets, and flaky detection
+- Rust-powered, zero-magic execution
+
+Issues and feature requests welcome on GitHub.
