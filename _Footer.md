@@ -1,6 +1,3 @@
-
----
-
 **hsemulator** — Local runner for HubSpot Workflow Custom Code Actions  
 Built for fast iteration, deterministic testing, and CI confidence.
 
